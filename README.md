@@ -76,4 +76,4 @@ Para tornar o projeto ainda mais impactante, vale criar uma versão mais fiel ao
 - 🌙 Tema claro/escuro com persistência da preferência do usuário.
 - 📱 Layout responsivo para desktop e dispositivos móveis.
 
-Esse tipo de projeto costuma chamar bastante atenção em um portfólio de Front-end e serve como um excelente exemplo didático para demonstrar HTML, CSS moderno e JavaScript puro em um contexto divertido e visualmente marcante.# packman_chatgpt_2026
+Esse tipo de projeto costuma chamar bastante atenção em um portfólio de Front-end e serve como um excelente exemplo didático para demonstrar HTML, CSS moderno e JavaScript puro em um contexto divertido e visualmente marcante.
