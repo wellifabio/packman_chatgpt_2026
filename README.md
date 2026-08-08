@@ -3,7 +3,7 @@
 Joco clássico dos anos 80 criado com IA ChatGPT.
 
 ## Prompt
-Gostaria de um packman em html, css e js para colocar no meu portifolio como exemplo para meus alunos de front-end, acrescente tema clare e escuro com um botão para troca de tema no topo da pagina, utilize cores retrô para deixar o clima dos anos 80 quando so video games da Atari eram luxo.
+Gostaria de um pac-man em html, css e js para colocar no meu portifolio como exemplo para meus alunos de front-end, acrescente tema clare e escuro com um botão para troca de tema no topo da pagina, utilize cores retrô para deixar o clima dos anos 80 quando so video games da Atari eram luxo.
 
 ## Resposta
 Excelente ideia para um portfólio de professor. Um clone simples do Pac-Man é um ótimo projeto para demonstrar aos alunos conceitos importantes de Front-end:
