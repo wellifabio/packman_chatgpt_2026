@@ -1,4 +1,4 @@
-# packman_chatgpt_2026
+# Pac-Man con ChatGpt
 
 Joco clássico dos anos 80 criado com IA ChatGPT.
 
